@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0B2B45,100:00B4D8&height=210&section=header&text=UDAY%20KUMAR&fontSize=48&fontColor=EAFBFF&fontAlignY=38&desc=CYBERSECURITY%20%7C%20SOC%20%7C%20THREAT%20INVESTIGATION&descAlignY=61&descSize=15&animation=fadeIn" alt="Uday Kumar cybersecurity profile banner">
 
 <a href="https://www.linkedin.com/in/uday-kumar-0b5564348"><img src="https://img.shields.io/badge/LINKEDIN-0B66C3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://udaykumar0.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00A6C7?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"></a>
+<a href="https://uday-kumar-portfolio-three.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00A6C7?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"></a>
 <a href="mailto:udhaykumar9542@gmail.com"><img src="https://img.shields.io/badge/EMAIL-15283D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <img src="https://komarev.com/ghpvc/?username=uday0103&label=PROFILE%20VIEWS&color=00B4D8&style=flat-square" alt="Profile views">
 
@@ -55,6 +55,18 @@ I build hands-on labs and practical projects to strengthen my understanding of h
 </div>
 
 **Core concepts:** TCP/IP · DNS · HTTP/HTTPS · Windows Event Logs · Linux · IOC Analysis · Phishing Investigation · Alert Triage · Threat Hunting Fundamentals
+
+## ◈ Explore My Portfolio
+
+<div align="center">
+
+<a href="https://uday-kumar-portfolio-three.vercel.app/">
+<img width="92%" src="https://img.shields.io/badge/OPEN%20MY%20PORTFOLIO-EXPLORE%20PROJECTS%20%7C%20SKILLS%20%7C%20CONTACT-00A6C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Uday Kumar portfolio">
+</a>
+
+**A closer look at my cybersecurity journey, technical work, and featured projects.**
+
+</div>
 
 ## ◈ Featured Security Projects
 
@@ -145,7 +157,7 @@ A VMware lab investigation using Nmap, Wireshark, Kali Linux, and Windows PowerS
 ### Let's connect and make systems more secure.
 
 <a href="https://www.linkedin.com/in/uday-kumar-0b5564348">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://udaykumar0.netlify.app/">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://uday-kumar-portfolio-three.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
 <a href="mailto:udhaykumar9542@gmail.com">Email</a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,100:07111F&height=100&section=footer" alt="Footer design">
