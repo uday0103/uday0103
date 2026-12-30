@@ -1,149 +1,114 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=40&pause=1000&color=00FF41&center=true&vCenter=true&width=800&height=100&lines=I+AM+UDAY+KUMAR;CYBERSECURITY+ENTHUSIAST;JAVA+FULL+STACK+DEVELOPER;SOC+ANALYST+ASPIRANT" />
-</p>
+<div align="center">
 
-<p align="center">
-<a href="https://www.linkedin.com/in/uday-kumar-0b5564348">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
+# Uday Kumar
 
-<a href="https://udaykumar0.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox"/>
-</a>
+### Cybersecurity Analyst | SOC Operations | Threat Detection & Incident Response
 
-<a href="mailto:udhaykumar9542@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-</p>
+Building practical skills in security monitoring, network investigation, and incident analysis.
 
-<h3 align="center">
-🔐 Ethical Hacker • ☕ Java Developer • 🚀 Problem Solver
-</h3>
+<a href="https://www.linkedin.com/in/uday-kumar-0b5564348"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://udaykumar0.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio"></a>
+<a href="mailto:udhaykumar9542@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=uday0103&label=Profile%20Views&color=00FF41&style=for-the-badge" />
-</p>
-<p align="center"> <img src="https://media.tenor.com/NOYF3f82b_gAAAAC/programmer.gif" width="500"> </p>
+<img src="https://komarev.com/ghpvc/?username=uday0103&label=Profile%20Views&color=0891B2&style=flat" alt="Profile views">
+
+</div>
 
 ---
 
-# 💫 About Me
+## About
 
+I am a Computer Science and Engineering graduate focused on developing practical cybersecurity skills and building security-focused projects.
 
-🎓 B.Tech Computer Science & Engineering Student
+My interests include Security Operations Centre (SOC) workflows, threat detection, network security, and incident investigation. I use hands-on labs and documented investigations to understand how security events are identified, analysed, and handled.
 
-🔐 Passionate about Cybersecurity, Ethical Hacking & Security Analysis
+- 🎓 B.Tech in Computer Science and Engineering
+- 🛡️ Microsoft Certified: Security Operations Analyst Associate (SC-200)
+- 🔎 Practising network analysis, alert investigation, and security monitoring
+- 📚 Documenting real-world cyber incidents and defensive lab exercises
+- 🎯 Career focus: Junior SOC Analyst / Cybersecurity Analyst
 
-💻 Java Full Stack Developer with strong problem-solving skills
+## Core Skills
 
+| Area | Technologies and concepts |
+|---|---|
+| SIEM & Detection | Microsoft Sentinel, Splunk, KQL, alert triage |
+| Endpoint Security | Microsoft Defender XDR, Windows Event Viewer |
+| Network Security | TCP/IP, DNS, HTTP/HTTPS, Nmap, Wireshark |
+| Incident Response | IOC analysis, phishing investigation, threat hunting fundamentals |
+| Security Frameworks | MITRE ATT&CK, OWASP Top 10 |
+| Operating Systems | Windows, Linux, Kali Linux |
+| Scripting & Querying | Python, SQL |
+| Security Testing | Burp Suite, vulnerability assessment labs |
 
+## Certifications
 
-## 🎯 Currently Working On
+- **Microsoft Certified: Security Operations Analyst Associate (SC-200)**
 
-- 🔐 SOC Analyst Preparation
-- 🛡️ Vulnerability Assessment & Penetration Testing
-- ☁️ Cloud Security
-- ☕ Java Spring Boot Applications
-- 🚀 Building Real-World Cybersecurity Projects
+## Featured Cybersecurity Projects
 
-🎯 Goal:
-Become a Security Analyst / SOC Analyst and contribute to securing modern digital systems.
+### 1. NetForensix — Network Forensics & SOC Investigation Platform
 
----
+A web-based investigation workspace for authorised PCAP/PCAPNG evidence. Includes packet summaries, explainable detection rules, alert-to-incident workflows, analyst notes, and evidence reports.
 
-# 🛠️ Tech Stack
+**Tech:** React, Vite, Python, FastAPI, Scapy, Supabase
 
-### 💻 Programming Languages
+- [Source code](https://github.com/uday0103/NetForensix)
+- [Live application](https://net-forensix.vercel.app/)
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+### 2. Real-World Cyber Incident Analysis
 
-### 🌐 Frontend
+A learning and research repository analysing publicly reported cyber incidents from a SOC perspective. Includes incident findings, investigation ideas, defensive controls, and synthetic KQL exercises.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Focus:** Incident analysis, SOC investigation, KQL, MITRE ATT&CK
 
-### ⚙ Backend & Database
+- [View repository](https://github.com/uday0103/Real-World-Cyber-Incident-Analysis)
 
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+### 3. Network Threat Investigation
 
-### 🔐 Cybersecurity Arsenal
+A practical VMware lab investigation using Nmap, Wireshark, Kali Linux, and Windows PowerShell to examine network reachability, open ports, listening processes, firewall rules, and packet behaviour.
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
-![Metasploit](https://img.shields.io/badge/Metasploit-2E2E2E?style=for-the-badge)
-![SQLMap](https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge)
-![Nessus](https://img.shields.io/badge/Nessus-00C176?style=for-the-badge)
-![Nikto](https://img.shields.io/badge/Nikto-6A5ACD?style=for-the-badge)
-![Hydra](https://img.shields.io/badge/Hydra-8B0000?style=for-the-badge)
-![OWASP](https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white)
+**Tools:** Nmap, Wireshark, Kali Linux, Windows PowerShell, VMware
 
-### 🛠 Tools
+- [View investigation](https://github.com/uday0103/Network-Threat-Investigation)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white)
+## Hands-on Learning
 
----
+- Network discovery, port scanning, and service enumeration with Nmap.
+- Packet inspection and TCP analysis with Wireshark.
+- Windows security logs and firewall configuration review.
+- Microsoft Sentinel and KQL investigation exercises.
+- Splunk searches, alert triage, and incident investigation practice.
+- Phishing and IOC analysis exercises.
+- MITRE ATT&CK mapping for publicly reported incidents.
 
-# 🚀 Featured Projects
+## Additional Technical Skills
 
-### 🔐 Privacy Protection and Intrusion Avoidance
-Cybersecurity-focused project designed to enhance privacy protection and intrusion prevention.
+**Languages:** Python, Java, SQL
 
-### 🤖 Fake News Detection
-Machine Learning model to identify and classify fake news articles.
+**Web:** HTML, CSS, JavaScript
 
-### 📋 Leave Management System
-Power Apps based leave approval and attendance management application.
+**Backend & Database:** Spring Boot, MySQL, REST APIs
 
-### ✈️ Tourly Java Full Stack
-Travel booking platform built using Java Full Stack technologies.
+**Developer Tools:** Git, GitHub, VS Code, Postman
 
-### 🌐 WEBTIDES
-Startup initiative delivering websites, web applications and digital solutions.
+## GitHub Activity
 
-<p align="center">
-═══════════════════════════════════════════════════════
-</p>
+<div align="center">
 
-# 📊 GitHub Analytics
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=uday0103&show_icons=true&hide_border=true&theme=transparent&title_color=0891B2&icon_color=0891B2" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uday0103&layout=compact&hide_border=true&theme=transparent&title_color=0891B2" alt="Top languages">
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=uday0103&show_icons=true&theme=tokyonight"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uday0103&layout=compact&theme=tokyonight"/>
-</p>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=uday0103&hide_border=true&theme=transparent&ring=0891B2&fire=0891B2&currStreakLabel=0891B2" alt="GitHub contribution streak">
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=uday0103&theme=tokyonight"/>
-</p>
+</div>
 
 ---
 
-# 📈 Contribution Graph
+<div align="center">
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=uday0103&theme=react-dark"/>
-</p>
+**Interested in security operations, threat detection, and continuous learning.**
 
----
+*Secure • Investigate • Improve*
 
-
-
-
-> 🔐 "Security is not a product, but a process." — Bruce Schneier
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Thanks+For+Visiting+My+Profile;Let's+Build+Something+Amazing;Stay+Secure+%F0%9F%94%90" />
-</p>
-<h3 align="center">
-⚡ SECURE • BUILD • INNOVATE ⚡
-</h3>
+</div>
