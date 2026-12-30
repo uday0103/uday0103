@@ -55,7 +55,28 @@ I prefer building and testing over simply collecting tools. My GitHub contains p
 <tr>
 <td width="50%" valign="top">
 
-### 01 — NETFORENSIX
+### 01 — SENTINEL KQL DETECTION LAB
+**Detection Engineering / Microsoft Sentinel**
+
+A practical KQL detection engineering lab demonstrating identity, endpoint, email, and privilege-related threat detection with analyst-ready documentation.
+
+- Password spray and brute-force sign-in patterns
+- Risky sign-in and multi-country sign-in indicators
+- Suspicious PowerShell command-line patterns
+- Threat-labelled email attachments and inbox rules
+- Privileged role assignment monitoring
+- MITRE ATT&CK mapping, triage, and tuning guidance
+
+<sub>FOCUS: Microsoft Sentinel · KQL · SC-200 · Defender XDR</sub>
+
+<br>
+
+[ EXPLORE REPOSITORY ↗ ](https://github.com/uday0103/Sentinel-KQL-Detection-Lab)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 — NETFORENSIX
 **Network Forensics / SOC Investigation**
 
 A PCAP investigation workspace built to help analysts inspect network evidence and work through potential threats.
@@ -73,9 +94,11 @@ A PCAP investigation workspace built to help analysts inspect network evidence a
 [ OPEN LIVE APP ↗ ](https://net-forensix.vercel.app/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 02 — THREATLENS
+### 03 — THREATLENS
 **Real-World Cyber Incident Analysis**
 
 A research project examining publicly reported cyber incidents through a defensive security and SOC perspective.
@@ -92,16 +115,16 @@ A research project examining publicly reported cyber incidents through a defensi
 [ EXPLORE REPOSITORY ↗ ](https://github.com/uday0103/Real-World-Cyber-Incident-Analysis)
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 03 — NETWORK THREAT INVESTIGATION
+### 04 — NETWORK THREAT INVESTIGATION
 **Hands-on Network Security Lab**
 
 A documented VMware lab using Kali Linux, Nmap, Wireshark, and Windows PowerShell. The investigation explores network reachability, exposed ports, listening processes, firewall rules, and packet behaviour within the lab environment.
 
 <sub>TOOLS: Nmap · Wireshark · Kali Linux · Windows PowerShell</sub>
+
+<br>
 
 [ READ THE INVESTIGATION ↗ ](https://github.com/uday0103/Network-Threat-Investigation)
 
